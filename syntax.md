@@ -99,3 +99,5 @@
           <PIPELINE> '|' <NEWLINE-LIST> <PIPELINE>
        |  <COMMAND>
 ```
+
+c.f. https://cmdse.github.io/pages/appendix/bash-grammar.html
