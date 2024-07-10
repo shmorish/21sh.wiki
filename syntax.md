@@ -63,20 +63,16 @@
 
 <GROUP-COMMAND> ::=  '{' <LIST> '}'
 
-<LIST> ::=   <NEWLINE-LIST> <LIST0>
+<COMPOUND-LIST> ::=  <LIST0>
+                  |  <LIST1>
 
-<COMPOUND-LIST> ::=  <LIST>
-                  |  <NEWLINE-LIST> <LIST1>
-
-<LIST0> ::=   <LIST1> '\n' <NEWLINE-LIST>
-           |  <LIST1> '&' <NEWLINE-LIST>
-           |  <LIST1> ';' <NEWLINE-LIST>
+<LIST0> ::=  <LIST1> ';' <NEWLINE-LIST>
 
 <LIST1> ::=   <LIST1> '&&' <LIST1>
            |  <LIST1> '||' <LIST1>
            |  <LIST1> '&' <LIST1>
            |  <LIST1> ';' <LIST1>
-           |  <PIPELINE-COMMAND>
+           |  <PIPELINE>
 
 <LIST-TERMINATOR> ::= ';'
 
@@ -89,7 +85,7 @@
                  |  <PIPELINE>
 
 <PIPELINE> ::=
-          <PIPELINE> '|' <NEWLINE-LIST> <PIPELINE>
+          <PIPELINE> '|' <PIPELINE>
        |  <COMMAND>
 ```
 
