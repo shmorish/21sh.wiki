@@ -23,25 +23,6 @@
                 |  <NUMBER> '>>' <WORD>
                 |  '<<' <WORD>
                 |  <NUMBER> '<<' <WORD>
-                |  '<&' <NUMBER>
-                |  <NUMBER> '<&' <NUMBER>
-                |  '>&' <NUMBER>
-                |  <NUMBER> '>&' <NUMBER>
-                |  '<&' <WORD>
-                |  <NUMBER> '<&' <WORD>
-                |  '>&' <WORD>
-                |  <NUMBER> '>&' <WORD>
-                |  '<<-' <WORD>
-                |  <NUMBER> '<<-' <WORD>
-                |  '>&' '-'
-                |  <NUMBER> '>&' '-'
-                |  '<&' '-'
-                |  <NUMBER> '<&' '-'
-                |  '&>' <WORD>
-                |  <NUMBER> '<>' <WORD>
-                |  '<>' <WORD>
-                |  '>|' <WORD>
-                |  <NUMBER> '>|' <WORD>
 
 <SIMPLE-COMMAND-ELEMENT> ::= <WORD>
                           |  <REDIRECTION>
