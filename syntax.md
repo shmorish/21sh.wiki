@@ -72,26 +72,19 @@
            |  <LIST1> '&' <NEWLINE-LIST>
            |  <LIST1> ';' <NEWLINE-LIST>
 
-<LIST1> ::=   <LIST1> '&&' <NEWLINE-LIST> <LIST1>
-           |  <LIST1> '||' <NEWLINE-LIST> <LIST1>
-           |  <LIST1> '&' <NEWLINE-LIST> <LIST1>
-           |  <LIST1> ';' <NEWLINE-LIST> <LIST1>
-           |  <LIST1> '\n' <NEWLINE-LIST> <LIST1>
+<LIST1> ::=   <LIST1> '&&' <LIST1>
+           |  <LIST1> '||' <LIST1>
+           |  <LIST1> '&' <LIST1>
+           |  <LIST1> ';' <LIST1>
            |  <PIPELINE-COMMAND>
 
-<LIST-TERMINATOR> ::= '\n'
-                   |  ';'
-
-<NEWLINE-LIST> ::=
-                  |  <NEWLINE-LIST> '\n'
+<LIST-TERMINATOR> ::= ';'
 
 <SIMPLE-LIST> ::=  <SIMPLE-LIST1>
-                |  <SIMPLE-LIST1> '&'
                 |  <SIMPLE-LIST1> ';'
 
-<SIMPLE-LIST1> ::=  <SIMPLE-LIST1> '&&' <NEWLINE-LIST> <SIMPLE-LIST1>
-                 |  <SIMPLE-LIST1> '||' <NEWLINE-LIST> <SIMPLE-LIST1>
-                 |  <SIMPLE-LIST1> '&' <SIMPLE-LIST1>
+<SIMPLE-LIST1> ::=  <SIMPLE-LIST1> '&&' <SIMPLE-LIST1>
+                 |  <SIMPLE-LIST1> '||' <SIMPLE-LIST1>
                  |  <SIMPLE-LIST1> ';' <SIMPLE-LIST1>
                  |  <PIPELINE>
 
