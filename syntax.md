@@ -63,15 +63,12 @@
 
 <GROUP-COMMAND> ::=  '{' <LIST> '}'
 
-<COMPOUND-LIST> ::=  <LIST0>
-                  |  <LIST1>
+<COMPOUND-LIST> ::=  <LIST>
 
-<LIST0> ::=  <LIST1> ';' <NEWLINE-LIST>
-
-<LIST1> ::=   <LIST1> '&&' <LIST1>
-           |  <LIST1> '||' <LIST1>
-           |  <LIST1> '&' <LIST1>
-           |  <LIST1> ';' <LIST1>
+<LIST> ::=   <LIST> '&&' <LIST>
+           |  <LIST> '||' <LIST>
+           |  <LIST> '&' <LIST>
+           |  <LIST> ';' <LIST>
            |  <PIPELINE>
 
 <LIST-TERMINATOR> ::= ';'
