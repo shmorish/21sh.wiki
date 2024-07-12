@@ -48,7 +48,6 @@
 
 <LIST> ::=   <LIST> '&&' <LIST>
            |  <LIST> '||' <LIST>
-           |  <LIST> '&' <LIST>
            |  <LIST> ';' <LIST>
            |  <PIPELINE>
 
